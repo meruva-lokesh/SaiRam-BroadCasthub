@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Broadcast Platform",
+    "slug": "broadcast-platform",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0a1a"
+    },
+    "updates": {
+      "enabled": false
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.broadcasthub.platform",
+      "icon": "./assets/icon.png"
+    },
+    "android": {
+      "package": "com.broadcasthub.platform",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0a0a1a"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "Broadcast Platform",
+      "shortName": "BroadcastHub",
+      "description": "Secure one-way communication for teams",
+      "themeColor": "#6366f1",
+      "backgroundColor": "#0a0a1a"
+    },
+    "plugins": [
+      "expo-notifications",
+      "expo-document-picker",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Broadcast Platform to access your photos for sharing files.",
+          "cameraPermission": "Allow Broadcast Platform to access your camera."
+        }
+      ]
+    ]
+  }
+}
